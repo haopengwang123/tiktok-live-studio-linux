@@ -412,6 +412,9 @@ run_app() {
     start_capture_helper
     keep_window_visible &
     cd "$(dirname "$exe")"
+    # Un terminal integrado puede heredar el modo Node del editor Electron.
+    # El ejecutable de LIVE Studio necesita arrancar con su interfaz gráfica.
+    unset ELECTRON_RUN_AS_NODE
     [[ -n "${CAPTURE_PID:-}" ]] || exec umu-run "$exe"
     # Puede haber salido ya, si otra ventana de la app tiene el ayudante.
     trap 'kill "$CAPTURE_PID" 2>/dev/null || true' EXIT

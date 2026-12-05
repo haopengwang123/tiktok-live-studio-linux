@@ -1,6 +1,6 @@
 # Maintainer: Joseph <joseph62937@gmail.com>
 pkgname=tiktok-live-studio-wine
-pkgver=1.6.6
+pkgver=1.6.7
 pkgrel=1
 pkgdesc="TikTok LIVE Studio (Windows) en Linux mediante umu-launcher/Proton"
 arch=('x86_64')
@@ -31,7 +31,7 @@ source=('tiktok-live-studio'
         'winex11-screen-capture.patch'
         'LICENSE'
         'COPYING.LIB')
-sha256sums=('21553af761d892aaa124cbf91cc3a24b9147db170283ddae09cbd0087fd1f60e'
+sha256sums=('0318d093078d36964dc7cb14e5023de7e6494a3a14b66f66a7ea5d8110356833'
             'bd18e4f6f5d968f3a2112cdc38c5f1c56a04929473caf79863051a186ef73a1b'
             '885883c779d6d90d279bf35054169950a70a3fcd76da7f8d2e4c12947fd6e05d'
             '456ef04418a8ce085bfbeb5f0ac3ba06e71382e6bdebccb8653f01a43f3fbf48'
